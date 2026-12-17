@@ -1,0 +1,15 @@
+{
+  "name": "pulseops",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Service Usage and Operations Dashboard",
+  "scripts": {
+    "setup": "npm install && npm --prefix backend install && npm --prefix frontend install",
+    "dev": "concurrently -k -n BACKEND,FRONTEND -c blue,green \"npm --prefix backend run dev\" \"npm --prefix frontend run dev -- --port 5174\"",
+    "start": "npm --prefix backend start",
+    "test": "npm --prefix backend test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}
